@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather AI Bot</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Segoe UI, sans-serif;
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 16px;
+            width: 360px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            color: #333;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px 25px;
+            border-radius: 8px;
+            border: none;
+            background: #4facfe;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #00c6ff;
+        }
+
+        p {
+            margin-top: 20px;
+            color: #333;
+            white-space: pre-line;
+        }
+    </style>
+</head>
+
+<body>
+<div class="container">
+
+<h2>🌦️ Weather Report AI Bot</h2>
+
+<form method="POST">
+    <input type="text" name="city" placeholder="Enter city name" required>
+    <br>
+    <button type="submit">Get Weather</button>
+</form>
+
+<p><strong>{{ report }}</strong></p>
+
+</div>
+</body>
+</html>
